@@ -149,9 +149,6 @@ expose_php=Off\n' > /usr/local/etc/php/conf.d/opcache.ini
 RUN printf '#!/bin/sh\n\
 set -e\n\
 \n\
-echo "==> Generating app key if not set..."\n\
-php artisan key:generate --no-interaction --force\n\
-\n\
 echo "==> Running database migrations..."\n\
 php artisan migrate --force --no-interaction\n\
 \n\
